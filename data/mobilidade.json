@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T15:14:57.348534+00:00",
+  "updated_at": "2026-12-18T15:09:50.187934+00:00",
   "source": "Open-Meteo",
   "source_url": "https://open-meteo.com/",
   "reference": "São Paulo, SP",
   "current": {
-    "time": "2026-12-17T12:00",
-    "temperature_2m": 22.3,
+    "time": "2026-12-18T12:00",
+    "temperature_2m": 29.3,
     "precipitation": 0.0,
     "weather_code": 3
   },
   "today": {
-    "time": "2026-12-17",
-    "temperature_2m_max": 25.1,
-    "temperature_2m_min": 19.2,
-    "precipitation_probability_max": 100,
-    "precipitation_sum": 10.0
+    "time": "2026-12-18",
+    "temperature_2m_max": 29.3,
+    "temperature_2m_min": 17.6,
+    "precipitation_probability_max": 99,
+    "precipitation_sum": 3.2
   },
   "transit": {
     "line3": "Não verificado",
